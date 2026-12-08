@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7COM2008 Cloud Networking Demo - 26000700</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 40px; color: #222; background: #f4f7fb; }
+  h1   { color: #0b4f8a; }
+  .box { background: #fff; border: 1px solid #cdd8e6; border-radius: 6px; padding: 16px 22px; margin-bottom: 18px; }
+  footer { font-size: 0.85em; color: #666; }
+</style>
+</head>
+<body>
+  <h1>Hello from the Cloud - 7COM2008 Task 3</h1>
+
+  <div class="box">
+    <h2>About this page</h2>
+    <p>This is a static website hosted on <strong>render.com</strong> (Platform as a Service).
+       The source code lives in a public GitHub repository and render.com rebuilds
+       the site automatically every time a new commit is pushed.</p>
+    <p>Student ID: <strong>26000700</strong></p>
+  </div>
+
+  <div class="box">
+    <h2>How this page reaches Mininet</h2>
+    <ul>
+      <li>H1 (10.0.0.1) sends the request through switches s1, s2 and s3.</li>
+      <li>The NAT gateway (10.0.0.254) translates the private address to the VM's address.</li>
+      <li>The request crosses the internet to render.com over HTTPS (TLS).</li>
+      <li>The page is shown in H1's xterm using <code>curl</code> and <code>lynx</code>.</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Cloud service models</h2>
+    <ul>
+      <li><strong>IaaS</strong> - the customer manages the OS, runtime and application.</li>
+      <li><strong>PaaS</strong> - the customer manages only the code and its configuration (this site).</li>
+      <li><strong>SaaS</strong> - the customer manages only users and data.</li>
+    </ul>
+  </div>
+
+  <footer>University of Hertfordshire - 7COM2008 Wireless, Mobile and Cloud Networking - 2026/27</footer>
+</body>
+</html>
